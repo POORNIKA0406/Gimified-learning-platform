@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Math Game | Gamified Learning</title>
+    <link rel="stylesheet" href="pdl.css">
+</head>
+<body>
+
+<div class="game-container">
+    <h2>🧠 Math Challenge</h2>
+
+    <div class="score">
+        Score: <span id="score">0</span>
+    </div>
+
+    <div class="question">
+        <span id="num1"></span>
+        <span id="operator"></span>
+        <span id="num2"></span>
+    </div>
+
+    <input type="number" id="answer" placeholder="Enter your answer">
+
+    <button onclick="checkAnswer()">Submit</button>
+
+    <p id="result"></p>
+</div>
+
+<script src="learing.js"></script>
+</body>
+</html>
